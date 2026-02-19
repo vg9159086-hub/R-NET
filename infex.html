@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>R-NET</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #f5f5f5;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        /* Logo no topo */
+        .logo {
+            margin-top: 30px;
+            width: 220px;
+        }
+
+        /* Welcome */
+        .welcome {
+            margin-top: 80px;
+            width: 400px;
+        }
+
+        /* Botão Click */
+        .click-btn {
+            margin-top: 60px;
+            width: 220px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .click-btn:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Logo -->
+    <img src="logo.png" class="logo">
+
+    <!-- Welcome -->
+    <br>
+    <img src="icon1.png" class="welcome">
+
+    <!-- Botão que funciona -->
+    <br>
+    <img src="icon2.png" class="click-btn" onclick="entrar()">
+
+    <script>
+        function entrar() {
+            window.location.href = "home.html";
+        }
+    </script>
+
+</body>
+</html>
